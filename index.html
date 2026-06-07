@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Palacia | Bihar's First 2D Sketchbook Restaurant</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Step into a hand-drawn monochrome world at The Palacia, Patna's unique 2D-themed restaurant. Enjoy authentic North Indian, Chinese, Continental, and Thai delicacies.">
+    <meta name="keywords" content="The Palacia, 2D restaurant Patna, sketchbook theme cafe, best restaurant in Patna, Saguna More restaurants, Indian Chinese food Patna">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Caveat:wght@600&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Paper Texture Grid Overlay -->
+    <div class="grid-overlay"></div>
+
+    <!-- Floating Brush / Color Theme Toggle -->
+    <button id="theme-toggle" class="theme-toggle-btn" title="Color it In!" aria-label="Toggle monochrome and watercolor theme">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="brush-icon">
+            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+            <path d="M7.5 10.5c.828 0 1.5-.672 1.5-1.5s-.672-1.5-1.5-1.5-1.5.672-1.5 1.5.672 1.5 1.5 1.5z"/>
+            <path d="M11.5 7.5c.828 0 1.5-.672 1.5-1.5S12.328 4.5 11.5 4.5 10 5.172 10 6s.672 1.5 1.5 1.5z"/>
+            <path d="M16.5 9.5c.828 0 1.5-.672 1.5-1.5s-.672-1.5-1.5-1.5-1.5.672-1.5 1.5.672 1.5 1.5 1.5z"/>
+            <path d="M6 14c0-2 2-3 4-3 2.5 0 3 1.5 4.5 2.5S17 12 18 14c1 2-2 5-6 5s-6-3-6-5z"/>
+        </svg>
+        <span class="tooltip-text">Color It In!</span>
+    </button>
+
+    <!-- Custom Sparkle/Heart Particle Container -->
+    <div id="particle-container"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo-link">
+                <div class="logo-sketch">
+                    <span class="logo-txt">The Palacia</span>
+                    <span class="logo-sub">2D Living Canvas</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#concept" class="nav-link">The Concept</a></li>
+                    <li><a href="#menu" class="nav-link">Menu Book</a></li>
+                    <li><a href="#instagram" class="nav-link">Insta Feed</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#reserve" class="nav-link nav-btn-sketch">Book a Table</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section with Background Slideshow -->
+    <section id="home" class="hero-section">
+        <!-- Background Image Slideshow -->
+        <div class="hero-slideshow" id="hero-slideshow">
+            <div class="slide active" style="background-image: url('assets/hero_bg_1.png')"></div>
+            <div class="slide" style="background-image: url('assets/hero_bg_2.png')"></div>
+            <div class="slide" style="background-image: url('assets/hero_bg_3.png')"></div>
+            <div class="slide" style="background-image: url('assets/hero_bg_4.png')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-container">
+            <div class="hero-content" data-reveal="left">
+                <div class="tag-sketch">✨ Patna's First 2D Sketch Restaurant</div>
+                <h1 class="hero-title">Step Into a <span class="highlight-sketch">Living Comic Book</span></h1>
+                <p class="hero-subtitle">
+                    Where the lines of culinary mastery and hand-drawn artistry blur. Experience Bihar's most aesthetic culinary wonderland, serving rich North Indian, Chinese, Continental, and Thai favorites.
+                </p>
+                <div class="hero-actions">
+                    <a href="#reserve" class="btn-handdrawn primary-btn">
+                        <span>Book a Sketch-Table</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#menu" class="btn-handdrawn secondary-btn">
+                        <span>Explore the Menu</span>
+                    </a>
+                </div>
+                <!-- Scroll Indicator -->
+                <div class="scroll-indicator">
+                    <span>Scroll to explore</span>
+                    <div class="scroll-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual" data-reveal="right">
+                <div class="sketch-frame">
+                    <img src="assets/interior_2d_sketch.png" alt="Inside The Palacia - 2D Sketch Restaurant Interior" class="sketch-img">
+                    <div class="frame-caption">Our Actual Sketchbook Interior</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Decorative wave separator -->
+    <div class="section-separator">
+        <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1350,25 1440,30 L1440,60 L0,60 Z" fill="var(--card-bg)"/>
+        </svg>
+    </div>
+
+    <!-- Concept Section -->
+    <section id="concept" class="concept-section">
+        <div class="section-container">
+            <div class="indian-mandala-decor" id="mandala-top"></div>
+            
+            <div class="section-header" data-reveal="up">
+                <h2 class="section-title">The Art of the 2D Concept</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="concept-grid">
+                <div class="concept-card sketch-style" data-reveal="up" data-delay="0">
+                    <div class="icon-bubble">✏️</div>
+                    <h3>Monochrome Wonderland</h3>
+                    <p>Every single wall, chair, and table is custom hand-painted to resemble a 2D line drawing. Diners feel like they are stepping straight into a clean, sketch-book comic canvas.</p>
+                </div>
+
+                <div class="concept-card sketch-style" data-reveal="up" data-delay="150">
+                    <div class="icon-bubble">🍲</div>
+                    <h3>Saffron & Spices Fusion</h3>
+                    <p>While the backdrop remains purely black-and-white, our authentic Indian, Chinese, and Continental food explodes onto your table in full, vibrant colors, flavors, and aromas.</p>
+                </div>
+
+                <div class="concept-card sketch-style" data-reveal="up" data-delay="300">
+                    <div class="icon-bubble">📸</div>
+                    <h3>Unmatched Aesthetics</h3>
+                    <p>Designed for creators and food lovers. Every corner is a frame, and every dish is a piece of art waiting to be captured on your Instagram grid.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Book Section -->
+    <section id="menu" class="menu-section">
+        <div class="section-container">
+            <div class="section-header" data-reveal="up">
+                <h2 class="section-title">The Menu Journal</h2>
+                <p class="section-subtitle">Flip through our handpicked signature delicacies</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-filter="all">All Specialties</button>
+                <button class="tab-btn" data-filter="north-indian">North Indian</button>
+                <button class="tab-btn" data-filter="chinese-thai">Chinese & Thai</button>
+                <button class="tab-btn" data-filter="continental">Continental</button>
+                <button class="tab-btn" data-filter="shakes-mocktails">Shakes & Coolers</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- Dish 1 -->
+                <div class="menu-item-card sketch-style" data-category="north-indian">
+                    <div class="menu-item-img-wrapper">
+                        <img src="assets/paneer_lababdar.png" alt="Paneer Lababdar" class="menu-item-img">
+                        <div class="menu-tag">Best Seller</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Paneer Lababdar</h3>
+                            <span class="menu-item-price">₹320</span>
+                        </div>
+                        <p class="menu-item-desc">Fresh paneer cubes simmered in a creamy, velvety tomato and cashew nut gravy, spiced with local Indian herbs.</p>
+                        <div class="menu-item-footer">
+                            <span class="spicy-level">🌶️ Mild</span>
+                            <button class="add-to-order-btn" data-name="Paneer Lababdar">Add To Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div class="menu-item-card sketch-style" data-category="chinese-thai">
+                    <div class="menu-item-img-wrapper">
+                        <img src="assets/crispy_baby_corn.png" alt="Crispy Baby Corn Chili" class="menu-item-img">
+                        <div class="menu-tag">Star Pick</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Crispy Baby Corn Chili</h3>
+                            <span class="menu-item-price">₹240</span>
+                        </div>
+                        <p class="menu-item-desc">Golden fried baby corn fingers tossed in a wok with fresh capsicum, red onions, garlic, and fiery green chilies in a dark soy glaze.</p>
+                        <div class="menu-item-footer">
+                            <span class="spicy-level">🌶️🌶️ Medium</span>
+                            <button class="add-to-order-btn" data-name="Crispy Baby Corn Chili">Add To Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div class="menu-item-card sketch-style" data-category="north-indian">
+                    <div class="menu-item-img-wrapper">
+                        <img src="assets/tandoori_platter.png" alt="Signature Tandoori Platter" class="menu-item-img">
+                        <div class="menu-tag">Chef's Platter</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Signature Tandoori Platter</h3>
+                            <span class="menu-item-price">₹450</span>
+                        </div>
+                        <p class="menu-item-desc">An authentic assortment of smoke-kissed paneer tikka, seekh kebabs, and marinated tandoori starters served with tangy mint chutney.</p>
+                        <div class="menu-item-footer">
+                            <span class="spicy-level">🌶️🌶️ Medium</span>
+                            <button class="add-to-order-btn" data-name="Signature Tandoori Platter">Add To Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 4 -->
+                <div class="menu-item-card sketch-style" data-category="shakes-mocktails">
+                    <div class="menu-item-img-wrapper">
+                        <img src="assets/kitkat_shake.png" alt="KitKat Milkshake" class="menu-item-img">
+                        <div class="menu-tag">Popular</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Loaded KitKat Shake</h3>
+                            <span class="menu-item-price">₹180</span>
+                        </div>
+                        <p class="menu-item-desc">Rich double-chocolate milkshake blended with original KitKat wafers, topped with thick whipped cream and fudge sauce.</p>
+                        <div class="menu-item-footer">
+                            <span class="spicy-level">🥛 Sweet</span>
+                            <button class="add-to-order-btn" data-name="Loaded KitKat Shake">Add To Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 5 -->
+                <div class="menu-item-card sketch-style" data-category="north-indian">
+                    <div class="menu-item-img-wrapper">
+                        <img src="assets/butter_chicken.png" alt="Butter Chicken" class="menu-item-img">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Classic Butter Chicken</h3>
+                            <span class="menu-item-price">₹360</span>
+                        </div>
+                        <p class="menu-item-desc">Succulent tandoori-grilled chicken chunks simmered in a luscious butter and cream gravy, sweet and mildly spiced.</p>
+                        <div class="menu-item-footer">
+                            <span class="spicy-level">🌶️ Mild</span>
+                            <button class="add-to-order-btn" data-name="Classic Butter Chicken">Add To Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 6 -->
+                <div class="menu-item-card sketch-style" data-category="chinese-thai">
+                    <div class="menu-item-img-wrapper">
+                        <img src="assets/hakka_noodles.png" alt="Vegetable Hakka Noodles" class="menu-item-img">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Veg Hakka Noodles</h3>
+                            <span class="menu-item-price">₹220</span>
+                        </div>
+                        <p class="menu-item-desc">Steaming long Hakka noodles wok-tossed with carrot juliennes, spring onions, cabbage, and light seasoning.</p>
+                        <div class="menu-item-footer">
+                            <span class="spicy-level">🌶️ Mild</span>
+                            <button class="add-to-order-btn" data-name="Veg Hakka Noodles">Add To Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 7 -->
+                <div class="menu-item-card sketch-style" data-category="continental">
+                    <div class="menu-item-img-wrapper">
+                        <img src="assets/alfredo_pasta.png" alt="Alfredo Pasta" class="menu-item-img">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Creamy Alfredo Pasta</h3>
+                            <span class="menu-item-price">₹280</span>
+                        </div>
+                        <p class="menu-item-desc">Penne pasta tossed in an rich Parmesan cheese white sauce with garlic cloves, button mushrooms, and oregano flakes.</p>
+                        <div class="menu-item-footer">
+                            <span class="spicy-level">🧀 Cheesy</span>
+                            <button class="add-to-order-btn" data-name="Creamy Alfredo Pasta">Add To Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 8 -->
+                <div class="menu-item-card sketch-style" data-category="shakes-mocktails">
+                    <div class="menu-item-img-wrapper">
+                        <img src="assets/virgin_mojito.png" alt="Virgin Mojito" class="menu-item-img">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Classic Virgin Mojito</h3>
+                            <span class="menu-item-price">₹140</span>
+                        </div>
+                        <p class="menu-item-desc">Muddled fresh mint leaves and juicy lime slices topped with chilled soda, sweet syrup, and crushed ice.</p>
+                        <div class="menu-item-footer">
+                            <span class="spicy-level">🍋 Fresh</span>
+                            <button class="add-to-order-btn" data-name="Classic Virgin Mojito">Add To Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Simulator Grid Section -->
+    <section id="instagram" class="instagram-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">The Instagram Grid</h2>
+                <p class="section-subtitle">Catch up with our viral sketchbook moments on <a href="https://www.instagram.com/the.palacia/" target="_blank" class="insta-link">@the.palacia</a></p>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Profile Info Card -->
+            <div class="insta-profile-card sketch-style">
+                <div class="profile-avatar-sketch">
+                    <span>P</span>
+                </div>
+                <div class="profile-details">
+                    <div class="profile-username-row">
+                        <h3 class="profile-handle">the.palacia</h3>
+                        <a href="https://www.instagram.com/the.palacia/" target="_blank" class="follow-btn-sketch">Follow</a>
+                    </div>
+                    <div class="profile-stats">
+                        <span><strong>28</strong> posts</span>
+                        <span><strong>12.4K</strong> followers</span>
+                        <span><strong>12</strong> following</span>
+                    </div>
+                    <div class="profile-bio">
+                        <strong>The Palacia ✏️📖</strong><br>
+                        ✨ Bihar's First 2D Sketch Restaurant.<br>
+                        🎨 Living in a hand-drawn comic world!<br>
+                        📍 Patna, Saguna More | Pure Culinary Art.<br>
+                        ✨ Tag us & get featured! #LivingInSketch
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instagram Grid -->
+            <div class="insta-grid">
+                <!-- Post 1 -->
+                <div class="insta-post-card sketch-style" data-id="1" data-likes="2840" data-comments="142">
+                    <div class="insta-img-container">
+                        <img src="assets/interior_2d_sketch.png" alt="2D Sketch Interior" class="insta-img">
+                        <div class="insta-overlay">
+                            <div class="overlay-stats">
+                                <span>❤️ <span class="like-count">2,840</span></span>
+                                <span>💬 142</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-text-short">Step into Bihar's first 2D sketchbook restaurant! ✏️✨</div>
+                </div>
+
+                <!-- Post 2 -->
+                <div class="insta-post-card sketch-style" data-id="2" data-likes="1954" data-comments="85">
+                    <div class="insta-img-container">
+                        <img src="assets/paneer_lababdar.png" alt="Paneer Lababdar" class="insta-img">
+                        <div class="insta-overlay">
+                            <div class="overlay-stats">
+                                <span>❤️ <span class="like-count">1,954</span></span>
+                                <span>💬 85</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-text-short">Our signature Paneer Lababdar. A dash of color in a black-and-white world! 🧀❤️</div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="insta-post-card sketch-style" data-id="3" data-likes="1420" data-comments="43">
+                    <div class="insta-img-container">
+                        <img src="assets/crispy_baby_corn.png" alt="Crispy Baby Corn" class="insta-img">
+                        <div class="insta-overlay">
+                            <div class="overlay-stats">
+                                <span>❤️ <span class="like-count">1,420</span></span>
+                                <span>💬 43</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-text-short">Crispy, spicy, and perfectly gold. Meet our Crispy Baby Corn Chili! 🌽🔥</div>
+                </div>
+
+                <!-- Post 4 -->
+                <div class="insta-post-card sketch-style" data-id="4" data-likes="2189" data-comments="104">
+                    <div class="insta-img-container">
+                        <img src="assets/tandoori_platter.png" alt="Tandoori Platter" class="insta-img">
+                        <div class="insta-overlay">
+                            <div class="overlay-stats">
+                                <span>❤️ <span class="like-count">2,189</span></span>
+                                <span>💬 104</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-text-short">Tandoori Platters smoking hot off the clay oven. 🔥🍢</div>
+                </div>
+
+                <!-- Post 5 -->
+                <div class="insta-post-card sketch-style" data-id="5" data-likes="1732" data-comments="62">
+                    <div class="insta-img-container">
+                        <img src="assets/kitkat_shake.png" alt="KitKat Shake" class="insta-img">
+                        <div class="insta-overlay">
+                            <div class="overlay-stats">
+                                <span>❤️ <span class="like-count">1,732</span></span>
+                                <span>💬 62</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-text-short">Satisfy your sweet tooth with our loaded KitKat Shake. 🍫🥤</div>
+                </div>
+
+                <!-- Post 6 -->
+                <div class="insta-post-card sketch-style text-quote-post" data-id="6" data-likes="1102" data-comments="28">
+                    <div class="quote-post-content">
+                        <span class="quote-mark">“</span>
+                        <p>Food is an art, dining is a canvas.</p>
+                        <span class="quote-author">- The Palacia</span>
+                    </div>
+                    <div class="insta-overlay">
+                        <div class="overlay-stats">
+                            <span>❤️ <span class="like-count">1,102</span></span>
+                            <span>💬 28</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Customer Reviews</h2>
+                <p class="section-subtitle">What foodies and sketch lovers say about us</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Review Cards Layout -->
+            <div class="reviews-wrapper">
+                <!-- Review 1 -->
+                <div class="review-bubble-card sketch-style">
+                    <div class="review-avatar">AN</div>
+                    <div class="review-body">
+                        <div class="review-meta">
+                            <h4 class="reviewer-name">Anjali Narayan</h4>
+                            <div class="star-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p class="review-comment">"Absolutely loved the 2D sketchbook theme! It honestly feels like you have stepped directly into an optical illusion or a sketch drawing. Extremely photogenic. We ordered the Paneer Lababdar and Garlic Naan, and the food was incredibly flavorful and rich."</p>
+                        <span class="platform-tag">Via Google Local Guide</span>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-bubble-card sketch-style">
+                    <div class="review-avatar">RK</div>
+                    <div class="review-body">
+                        <div class="review-meta">
+                            <h4 class="reviewer-name">Rahul Kumar</h4>
+                            <div class="star-rating">⭐⭐⭐⭐★</div>
+                        </div>
+                        <p class="review-comment">"Patna's first 2D restaurant and it does not disappoint. The interior lines look sharp and cartoonish. The crispy baby corn was spice-perfect and crunchy. Service was fast, though it gets quite busy on Sunday evenings. A fantastic spot for families!"</p>
+                        <span class="platform-tag">Via Swiggy Dineout</span>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-bubble-card sketch-style">
+                    <div class="review-avatar">SS</div>
+                    <div class="review-body">
+                        <div class="review-meta">
+                            <h4 class="reviewer-name">Sneha Singh</h4>
+                            <div class="star-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p class="review-comment">"Wonderful experience at The Palacia. We booked via EazyDiner and got a table instantly. The visual trick of the black and white chairs is mindblowing. Kids loved the KitKat shake and burgers. Highly recommended if you want good food and cool photos."</p>
+                        <span class="platform-tag">Via EazyDiner</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Reservation Form Section -->
+    <section id="reserve" class="reserve-section">
+        <!-- Background image for reservation -->
+        <div class="reserve-bg-image"></div>
+        <div class="reserve-bg-overlay"></div>
+        <div class="section-container">
+            <div class="indian-mandala-decor" id="mandala-bottom"></div>
+            
+            <div class="section-header" data-reveal="up">
+                <h2 class="section-title">Reserve a Sketch-Table</h2>
+                <p class="section-subtitle">Secure your canvas table for an unforgettable dining experience</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Booking Card -->
+            <div class="booking-container sketch-style">
+                <div class="booking-info-panel">
+                    <h3>Dining Notes</h3>
+                    <ul>
+                        <li>✨ Tables are held for 15 minutes past reservation time.</li>
+                        <li>🚫 No alcohol is served or permitted.</li>
+                        <li>🎂 Contact us in advance for custom birthday decoration themes.</li>
+                        <li>📞 Phone: +91 91234 56789</li>
+                        <li>📍 Location: Radhe Krishna Complex, Saguna More, Patna</li>
+                    </ul>
+                    <div class="booking-sketch-doodle">✏️📖🍽️</div>
+                </div>
+
+                <div class="booking-form-panel">
+                    <form id="reservation-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" required placeholder="eg. Abhinav Singh">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" required placeholder="eg. name@example.com">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" required placeholder="eg. 9876543210" pattern="[6789][0-9]{9}">
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Guests Count</label>
+                                <select id="guests" required>
+                                    <option value="" disabled selected>Select Guests</option>
+                                    <option value="2">2 Persons</option>
+                                    <option value="3">3 Persons</option>
+                                    <option value="4">4 Persons</option>
+                                    <option value="5">5 Persons</option>
+                                    <option value="6">6+ Persons</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Reservation Date</label>
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time Slot</label>
+                                <select id="time" required>
+                                    <option value="" disabled selected>Select Time</option>
+                                    <option value="12:00 PM">12:00 PM - Lunch</option>
+                                    <option value="1:30 PM">1:30 PM - Lunch</option>
+                                    <option value="3:00 PM">3:00 PM - Lunch</option>
+                                    <option value="7:00 PM">7:00 PM - Dinner</option>
+                                    <option value="8:30 PM">8:30 PM - Dinner</option>
+                                    <option value="10:00 PM">10:00 PM - Dinner</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="requests">Special Sketch Requests (Optional)</label>
+                            <textarea id="requests" placeholder="Any birthdays, eggless cakes requests, or table spot preferences..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-handdrawn submit-btn">
+                            <span>Book Table Now</span>
+                        </button>
+                    </form>
+
+                    <!-- Custom Confirm Paper Slip Success -->
+                    <div id="booking-success" class="booking-success-slip sketch-style hide">
+                        <div class="slip-torn-edge"></div>
+                        <h3>Booking Confirmed! ✏️🎉</h3>
+                        <p class="slip-desc">Please present this handwritten receipt at the reception desk.</p>
+                        
+                        <div class="receipt-details">
+                            <div class="receipt-row"><strong>Reservation Name:</strong> <span id="res-name"></span></div>
+                            <div class="receipt-row"><strong>Booking Code:</strong> <span id="res-code">PAL-8923</span></div>
+                            <div class="receipt-row"><strong>Guests count:</strong> <span id="res-guests"></span></div>
+                            <div class="receipt-row"><strong>Date & Time:</strong> <span id="res-datetime"></span></div>
+                        </div>
+
+                        <div class="receipt-seal">APPROVED</div>
+                        <button id="book-another-btn" class="btn-handdrawn secondary-btn">Book Another Table</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Post Detail Lightbox Modal -->
+    <div id="insta-modal" class="insta-modal hide" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content-container sketch-style">
+            <button class="modal-close-btn" aria-label="Close modal">×</button>
+            <div class="modal-grid">
+                <div class="modal-img-col">
+                    <img id="modal-img" src="" alt="Selected post image">
+                    <!-- Heart Overlay effect on double tap -->
+                    <div class="modal-heart-overlay">❤️</div>
+                </div>
+                <div class="modal-details-col">
+                    <div class="modal-author-row">
+                        <div class="avatar-small">P</div>
+                        <strong>the.palacia</strong>
+                        <span class="separator">•</span>
+                        <button class="modal-follow-btn">Follow</button>
+                    </div>
+                    
+                    <div class="modal-comments-area">
+                        <div class="comment-item">
+                            <strong>the.palacia</strong>
+                            <span id="modal-caption"></span>
+                        </div>
+                        <!-- Mock Comments -->
+                        <div class="comment-item">
+                            <strong>bihar_foodie</strong>
+                            <span>Wow! Patna has finally got a 2D themed café! Will definitely visit this weekend! 😍</span>
+                        </div>
+                        <div class="comment-item">
+                            <strong>aesthetic_snaps</strong>
+                            <span>Is the background hand-painted? Those lines look crazy real! 🎨📸</span>
+                        </div>
+                        <div class="comment-item">
+                            <strong>tasty_bites_patna</strong>
+                            <span>The Paneer Lababdar here is legendary. Best gravy in Danapur side. 🔥</span>
+                        </div>
+                    </div>
+
+                    <div class="modal-action-bar">
+                        <div class="action-icons">
+                            <button class="action-btn-heart" id="modal-like-btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="heart-svg">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </button>
+                            <button class="action-btn-comment">💬</button>
+                            <button class="action-btn-share">🔗</button>
+                        </div>
+                        <div class="likes-tally">
+                            <strong id="modal-likes-count">2,840</strong> likes
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="logo-sketch">
+                    <span class="logo-txt">The Palacia</span>
+                </div>
+                <p class="footer-desc">Experience dining in a comic book sketch. Bihar's first monochrome culinary adventure.</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/the.palacia/" target="_blank" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="Facebook">Facebook</a>
+                    <a href="#" aria-label="Zomato">Zomato</a>
+                </div>
+            </div>
+
+            <div class="footer-col links-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#concept">Concept</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#reserve">Table Reservation</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact & Hours</h3>
+                <p>📍 3rd Floor, Radhe Krishna Complex, Saguna More, Danapur, Patna, Bihar 801503</p>
+                <p>📞 +91 91234 56789</p>
+                <p>⏰ Open Daily: 11:00 AM - 11:00 PM</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Palacia. Hand-drawn with ❤️ for Patna.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Script -->
+    <script src="script.js"></script>
+</body>
+</html>
